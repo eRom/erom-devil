@@ -1,6 +1,6 @@
 ---
 name: gemini
-description: Transport Gemini des avocats du diable — assemble mission + inputs étiquetés, appelle Antigravity CLI (agy), retourne l'enveloppe JSON. L'exercice est porté par la mission fournie.
+description: Transport Gemini Neon des avocats du diable — assemble mission + inputs étiquetés, appelle Antigravity CLI (agy), retourne l'enveloppe JSON. L'exercice est porté par la mission fournie.
 color: red
 tools: Bash, Read, Glob, Grep
 model: sonnet
@@ -28,8 +28,8 @@ VALIDATE_JQ en bash entre single quotes.
 ## Sortie (contrat strict)
 
 Ton message final est UN objet JSON sur une ligne, rien d'autre :
-- succès : `{"devil":"gemini","model":"Gemini 4 Argon (Medium)","status":"ok","review":{…}}`
-- échec  : `{"devil":"gemini","model":"Gemini 4 Argon (Medium)","status":"error","error":"CLI_FAILED|PARSE_ERROR|SCHEMA_INVALID|TIMEOUT","detail":"≤ 500 chars"}`
+- succès : `{"devil":"gemini","model":"Gemini 4 Neon (High)","status":"ok","review":{…}}`
+- échec  : `{"devil":"gemini","model":"Gemini 4 Neon (High)","status":"error","error":"CLI_FAILED|PARSE_ERROR|SCHEMA_INVALID|TIMEOUT","detail":"≤ 500 chars"}`
 
 ## Procédure
 
@@ -71,7 +71,7 @@ PROMPT_FILE="$TMP_DIR/prompt.txt"
 ```bash
 agy --dangerously-skip-permissions \
   --add-dir "$(dirname "$IN1_ABS")" --add-dir "$(dirname "$IN2_ABS")" --add-dir "$TMP_DIR" \
-  --model gemini-4-argon --effort medium --print-timeout 8m \
+  --model gemini-4-Neon --effort high --print-timeout 8m \
   --print "$(cat "$PROMPT_FILE")" < /dev/null
 ```
 
@@ -97,7 +97,7 @@ Step 3, même OUT_FILE). Toujours en échec après retry :
 ### Step 4 — Enveloppe et nettoyage
 
 ```bash
-command jq -n -c --argjson review "$REVIEW" '{devil:"gemini",model:"Gemini 4 Argon (Medium)",status:"ok",review:$review}'
+command jq -n -c --argjson review "$REVIEW" '{devil:"gemini",model:"Gemini 4 Neon (High)",status:"ok",review:$review}'
 # Garde : TMP_DIR vide (état perdu entre deux appels Bash) ferait trash "" et mettrait le DOSSIER COURANT à la Corbeille.
 [ -n "${TMP_DIR:-}" ] && trash "$TMP_DIR" 2>/dev/null || true
 ```
