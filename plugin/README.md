@@ -24,7 +24,7 @@ travail sous quatre angles, du document amont à la porte de merge :
 
 | Devil | Modèle | Transport | Swarms |
 |---|---|---|---|
-| gemini | Gemini 4 Argon (Medium) | Antigravity CLI (agy) | oui |
+| gemini | Gemini 4 Neon (High) | Antigravity CLI (agy) | oui |
 | glm | glm-5.3-flash:cloud[1m] | claude CLI → ollama cloud | oui |
 | deepseek | deepseek-v4.1-flash:cloud[1m] | claude CLI → ollama cloud | oui |
 | opus | Opus 5.5 High | claude CLI | non (unitaire seulement) |

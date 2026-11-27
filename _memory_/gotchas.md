@@ -102,8 +102,9 @@
 - `--print` DERNIER flag avant le prompt ; `< /dev/null` obligatoire ;
   review lue depuis un FICHIER écrit par agy (bug amont #76, stdout parfois vide).
 - Depuis agy 1.5.3 (2026-11-08) : flag `--effort low|medium|high|xhigh|max`.
-  Le devil passe `--model gemini-4-argon --effort medium` (smoke test OK).
-  `agy models` liste aussi des IDs suffixés (`gemini-4-argon-medium`) : la forme
+  Le devil passe `--model gemini-4-neon --effort high` depuis 0.11.1 (smoke test
+  OK le 2026-11-27 ; avant : `gemini-4-argon --effort medium`).
+  `agy models` liste aussi des IDs suffixés (`gemini-4-neon-high`) : la forme
   modèle + `--effort` est celle retenue.
 
 ## sed glm→deepseek

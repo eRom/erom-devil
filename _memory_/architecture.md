@@ -36,7 +36,7 @@ amont à la porte de merge. Quatre exercices :
 **Les 5 agents = transport PUR** (ne connaissent pas l'exercice) :
 | agent | modèle | transport |
 |---|---|---|
-| gemini | Gemini 4 Argon (Medium) | agy (review par fichier, bug stdout #76) |
+| gemini | Gemini 4 Neon (High) | agy (review par fichier, bug stdout #76) |
 | glm | glm-5.3-flash:cloud[1m] | claude -p ollama cloud (JSON stdout) |
 | deepseek | deepseek-v4.1-flash:cloud[1m] | idem glm (jumeau sed) |
 | opus | Opus 5.5 High | claude -p (hors swarms, unitaire seulement) |

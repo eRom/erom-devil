@@ -71,7 +71,7 @@ PROMPT_FILE="$TMP_DIR/prompt.txt"
 ```bash
 agy --dangerously-skip-permissions \
   --add-dir "$(dirname "$IN1_ABS")" --add-dir "$(dirname "$IN2_ABS")" --add-dir "$TMP_DIR" \
-  --model gemini-4-Neon --effort high --print-timeout 8m \
+  --model gemini-4-neon --effort high --print-timeout 8m \
   --print "$(cat "$PROMPT_FILE")" < /dev/null
 ```
 
